@@ -3,6 +3,19 @@
   <channel>
     <title>Captionist</title>
     <item>
+      <title>Captionist 1.0 β9</title>
+      <pubDate>Fri, 25 Dec 2026 12:29:40 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.0 β9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+  <li>Translation works with every model of services such as RouterHub, where GPT models only answer at OpenAI's newer Responses address and Claude models only at Anthropic's Messages address: Captionist finds the right address by itself and remembers it. The error “This model does not support this endpoint” is gone, and if a model really can't be used, the message says so in plain words.</li>
+  <li>A Test button under the model in Settings › Translation sends one short line, so you know the model works before a whole batch uses it.</li>
+  <li>RouterHub no longer offers GPT-6.1 Sol. Captionist now suggests its successor, GPT-6.2 Sol, and switches to it by itself if GPT-6.1 Sol was chosen.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/IanBauters/captionist-updates/releases/download/v1.0-beta9/Captionist-1.0-beta9.dmg" length="13457421" type="application/octet-stream" sparkle:edSignature="iX0ZljiAEGesHg4TEN7M/WeVOkSd6Wgr0OKXLwSOGu3nehzTVjkdBrXBcPQ8358Z6qPRUSh+oRnupitipdjgCw=="/>
+    </item>
+    <item>
       <title>Captionist 1.0 β8</title>
       <pubDate>Thu, 24 Dec 2026 09:14:52 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
